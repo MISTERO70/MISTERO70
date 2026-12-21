@@ -8,7 +8,7 @@
 - 🎙️ **Watch:** YouTube — youtube.com/@MISTERO70
 - 🏠 **THA OZONE (the site):** thaozone.com
 - 🔗 **All links:** linktr.ee/mistero70
-- 💰 **Join THA OZONE on Patreon:** patreon.com/c/u33873183 — CREW $5 / STACK CHECK $10 / BOSS ROUNDTABLE $25
+- 💰 **Join THA OZONE on Patreon:** patreon.com/u33873183 — CREW $5 / STACK CHECK $10 / BOSS ROUNDTABLE $25
 - 🎵 **Music:** Profitisee — "The Game Done Changed, Part 1" out now on the streaming platforms
 
 *Chicago. American Douchebag Productions.*
